@@ -1,0 +1,19 @@
+{
+  "name": "ai-tutor-screener-main",
+  "version": "1.0.0",
+  "description": "OneClickDesigner hiring task implementation",
+  "main": "engine/workflowRunner.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test:run": "node test/run.js",
+    "test:vision": "node test/testVision.js",
+    "test:validator": "node test/testOutputValidator.js",
+    "test:prompt": "node test/testPromptBuilder.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "openai": "latest"
+  }
+}
