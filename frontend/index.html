@@ -1,44 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OCD Workflow Runner</title>
-    <link rel="stylesheet" href="/styles.css" />
+    <title>Scale100x.Ai — Franchise ROI Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <main class="container">
-      <h1>OneClickDesigner Local Runner</h1>
-      <p class="muted">Run the JSON workflow locally with your OpenAI key from <code>.env</code>.</p>
-
-      <form id="run-form">
-        <label>Image URL</label>
-        <input id="imageUrl" type="url" required value="https://images.unsplash.com/photo-1541643600914-78b084683702?w=800" />
-
-        <div class="grid">
-          <div>
-            <label>Aspect Ratio</label>
-            <input id="aspectRatio" type="text" value="9:16" />
-          </div>
-          <div>
-            <label>Model Gender</label>
-            <input id="modelGender" type="text" value="Female" />
-          </div>
-          <div>
-            <label>Model Ethnicity</label>
-            <input id="modelEthnicity" type="text" value="South Asian" />
-          </div>
-        </div>
-
-        <button id="submitBtn" type="submit">Run Workflow</button>
-      </form>
-
-      <section>
-        <h2>Response</h2>
-        <pre id="output">No run yet.</pre>
-      </section>
-    </main>
-
-    <script src="/app.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
